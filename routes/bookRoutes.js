@@ -11,5 +11,5 @@ router.get("/:id", bookController.getBookById);
 
 // Update book (admin or rental status)
 router.put("/:id", bookController.updateBook);
-
+// router.get("/", bookController.getBooks);
 module.exports = router;
