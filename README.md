@@ -23,7 +23,7 @@ Developed collaboratively as a group project.
 
 ```bash
 npm install
-npm run dev
+npm start
 ```
 
 ## 📂 Project Structure
